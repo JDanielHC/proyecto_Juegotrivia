@@ -1,0 +1,29 @@
+6. Materias
+- Circuitos: La electrónica se especializa en circuitos de bajo voltaje y semiconductores como el transistor.
+- Circuitos: En UTH se cursan Circuitos Eléctricos I y II junto con teoría de circuitos y electromagnetismo.
+- Circuitos: La electrónica y la ingeniería eléctrica comparten fundamentos matemáticos, físicos y de circuitos.
+- Circuitos: La ingeniería eléctrica se enfoca en alto voltaje y la electrónica en bajo voltaje y señales.
+- Circuitos: En 1884 Thomas Edison detectó el fenómeno termoiónico y surgió el diodo como primera válvula.
+- Circuitos: En 1907 Lee de Forest creó el triodo al añadir una rejilla al diodo.
+- Electrónica analógica: El plan de UTH incluye Electrónica Análoga I y II y electrónica de potencia.
+- Electrónica analógica: El diodo, el transistor, los circuitos integrados y los MOSFET impulsaron la electrónica.
+- Electrónica analógica: El transistor se desarrolló en 1947 en los Laboratorios Bell y reemplazó a las válvulas.
+- Electrónica analógica: La electrónica de potencia convierte energía en rectificadores, inversores, UPS y fuentes.
+- Electrónica analógica: En telecomunicaciones se diseñan sistemas de radio, televisión, telefonía, fibra y redes.
+- Electrónica digital: La electrónica digital trabaja con señales binarias, compuertas lógicas, flip-flops y memorias.
+- Electrónica digital: En UTH se estudian Electrónica Digital, Microcontroladores y Arquitectura de Computadoras.
+- Electrónica digital: Los sistemas digitales se aplican en microprocesadores, RISC, GPU, FPGA y redes.
+- Electrónica digital: En el plan de UTH se cursan Programación Embebida y Circuitos Integrados.
+- Medición: En laboratorio y planta se usan multímetros, osciloscopios y fuentes para medir y verificar señales.
+- Medición: En UTH se cursa Medición e Instrumentación de Dispositivos Electrónicos y análisis de sensores.
+- Medición: Los sensores captan variables físicas como temperatura, presión, nivel, flujo o posición.
+- Medición: También importan la compatibilidad electromagnética, el aislamiento eléctrico y la disipación térmica.
+- Medición: La documentación técnica incluye planos, diagramas de conexión, hojas de datos y procedimientos.
+- Control y automatización: Abarca control de procesos industriales, robótica, PLC, actuadores y sistemas de control.
+- Control y automatización: El flujograma de Electrónica en UTH tiene 56 asignaturas y 217 créditos en 14 períodos.
+- Control y automatización: Los actuadores y válvulas ejecutan acciones físicas según lo que indique el control.
+- Control y automatización: En UTH se cursan Automatización Industrial, Robótica Industrial y Control de Procesos.
+- Control y automatización: La Práctica Profesional Supervisada exige completar el plan o cursar las últimas dos clases.
+
+Fuentes:
+- Documento de referencia de Ingeniería en Computación y Electrónica (UTH).
