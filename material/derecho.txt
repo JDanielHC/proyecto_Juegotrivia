@@ -9,6 +9,44 @@
 - Conceptos jurídicos: UTH busca formar abogados éticos y competitivos.
 - Conceptos jurídicos: El egresado en Derecho aplica criterio crítico y base jurídica.
 - Conceptos jurídicos: El abogado debe actuar con ética, diligencia y responsabilidad.
+- Conceptos jurídicos: El derecho objetivo es el conjunto de normas que regulan la conducta de las personas en una sociedad.
+- Conceptos jurídicos: El derecho subjetivo es la facultad que la norma le da a una persona para exigir algo a otra.
+- Conceptos jurídicos: Una norma jurídica es una regla de conducta obligatoria que el Estado puede hacer cumplir por la fuerza.
+- Conceptos jurídicos: La coercibilidad es la posibilidad de hacer cumplir la norma jurídica con la fuerza del Estado.
+- Conceptos jurídicos: Las normas jurídicas pueden imponerse por la fuerza del Estado, mientras que las normas morales dependen de la conciencia de cada persona.
+- Conceptos jurídicos: Entre las fuentes del derecho están la ley, la costumbre, la jurisprudencia y la doctrina.
+- Conceptos jurídicos: La ley es la norma jurídica escrita que aprueba el órgano legislativo del Estado.
+- Conceptos jurídicos: La costumbre jurídica es una práctica que la comunidad repite y considera obligatoria.
+- Conceptos jurídicos: La jurisprudencia es el criterio que siguen los tribunales al resolver de la misma forma casos parecidos.
+- Conceptos jurídicos: La doctrina es el estudio y la opinión de los juristas sobre el derecho.
+- Conceptos jurídicos: Los principios generales del derecho son criterios básicos de justicia que sirven para interpretar y completar las normas.
+- Conceptos jurídicos: La jerarquía normativa ordena las normas de mayor a menor rango y pone a la Constitución en el primer lugar.
+- Conceptos jurídicos: Hans Kelsen explicó la jerarquía de las normas con la imagen de una pirámide.
+- Conceptos jurídicos: El derecho positivo es el que está vigente y se aplica en un país en un momento determinado.
+- Conceptos jurídicos: La derogación es la pérdida de vigencia de una ley porque otra posterior la deja sin efecto.
+- Conceptos jurídicos: La irretroactividad significa que una ley nueva no se aplica a hechos ocurridos antes de que existiera.
+- Conceptos jurídicos: El Código Civil de Honduras establece que las leyes no tienen efecto retroactivo, excepto en materia penal.
+- Conceptos jurídicos: Ignorantia legis non excusat significa que una vez vigente la ley, nadie puede alegar que no la conocía.
+- Conceptos jurídicos: La persona natural es el ser humano, y la persona jurídica es una organización a la que la ley reconoce derechos y obligaciones.
+- Conceptos jurídicos: La capacidad de goce es la aptitud para tener derechos y obligaciones, y la capacidad de ejercicio es la aptitud para ejercerlos por sí mismo.
+- Conceptos jurídicos: El sujeto de derecho es la persona que puede tener derechos y obligaciones.
+- Conceptos jurídicos: Un hecho jurídico es un suceso que produce efectos legales, como el nacimiento o la muerte de una persona.
+- Conceptos jurídicos: Un acto jurídico es una acción voluntaria que busca producir efectos legales, como firmar un contrato.
+- Conceptos jurídicos: Un contrato es un acuerdo entre dos o más personas que crea obligaciones entre ellas.
+- Conceptos jurídicos: Una obligación es el vínculo por el cual una persona debe dar, hacer o no hacer algo a favor de otra.
+- Conceptos jurídicos: El patrimonio es el conjunto de bienes, derechos y obligaciones de una persona que se pueden valorar en dinero.
+- Conceptos jurídicos: La prescripción es la pérdida o la adquisición de un derecho por el paso del tiempo que fija la ley.
+- Conceptos jurídicos: La buena fe es la honestidad y la lealtad con que deben actuar las personas en sus relaciones jurídicas.
+- Conceptos jurídicos: La presunción de inocencia significa que toda persona se considera inocente hasta que una sentencia declare su culpabilidad.
+- Conceptos jurídicos: Pacta sunt servanda significa que lo pactado obliga a las partes y debe cumplirse.
+- Conceptos jurídicos: In dubio pro reo significa que en caso de duda se decide a favor del acusado.
+- Conceptos jurídicos: El principio de legalidad penal dice que no hay delito ni pena sin una ley anterior que los establezca.
+- Conceptos jurídicos: Un delito es una conducta que la ley penal prohíbe y castiga con una pena.
+- Conceptos jurídicos: Una sentencia es la resolución con la que un juez o un tribunal decide un caso.
+- Conceptos jurídicos: La competencia es la facultad de un juez o tribunal para conocer de ciertos casos.
+- Conceptos jurídicos: El Corpus iuris civilis fue ordenado por el emperador Justiniano en el siglo VI.
+- Conceptos jurídicos: Las Siete Partidas se elaboraron en el reinado de Alfonso X el Sabio, en el siglo XIII.
+- Conceptos jurídicos: El Código Civil francés de 1804 se conoce como Código de Napoleón.
 - Áreas del Derecho: Los egresados en Derecho pueden trabajar en derecho penal y laboral.
 - Áreas del Derecho: El derecho civil y el derecho mercantil son ramas jurídicas.
 - Áreas del Derecho: El derecho administrativo y el derecho bancario forman parte del campo laboral.
@@ -19,17 +57,129 @@
 - Áreas del Derecho: La formación en UTH también abarca asignaturas de Formación General.
 - Áreas del Derecho: La Práctica Judicial Supervisada forma parte del cierre de carrera.
 - Áreas del Derecho: El egresado puede ejercer en sector público, privado o consultoría.
+- Áreas del Derecho: El derecho público regula la organización del Estado y las relaciones del Estado con las personas.
+- Áreas del Derecho: El derecho privado regula las relaciones entre particulares, como los contratos, la familia y la propiedad.
+- Áreas del Derecho: El derecho constitucional es la rama que estudia la Constitución, la organización del Estado y los derechos fundamentales.
+- Áreas del Derecho: El derecho penal define los delitos y establece las penas que corresponden a cada uno.
+- Áreas del Derecho: El derecho civil regula a las personas, la familia, los bienes, las obligaciones, los contratos y las sucesiones.
+- Áreas del Derecho: El derecho mercantil regula a los comerciantes, las empresas y los actos de comercio.
+- Áreas del Derecho: El derecho laboral regula la relación entre los trabajadores y los patronos.
+- Áreas del Derecho: El derecho administrativo regula la organización y el funcionamiento de la administración pública.
+- Áreas del Derecho: El derecho procesal regula los procedimientos que se siguen ante los tribunales para resolver los conflictos.
+- Áreas del Derecho: El derecho tributario regula los impuestos y la relación entre el Estado y los contribuyentes.
+- Áreas del Derecho: El derecho internacional público regula las relaciones entre los Estados y los organismos internacionales.
+- Áreas del Derecho: El derecho internacional privado resuelve qué ley se aplica cuando una relación entre particulares involucra a más de un país.
+- Áreas del Derecho: El derecho de familia regula el matrimonio, la filiación, los alimentos y las relaciones entre padres e hijos.
+- Áreas del Derecho: El derecho notarial regula la función del notario, que da fe pública a los actos y contratos.
+- Áreas del Derecho: El derecho ambiental protege los recursos naturales y regula su uso.
+- Áreas del Derecho: El derecho agrario regula la propiedad y el uso de la tierra rural.
+- Áreas del Derecho: El derecho bancario regula la actividad de los bancos y su relación con los clientes.
+- Áreas del Derecho: En Honduras, el Código de la Niñez y de la Adolescencia regula los derechos de los menores de edad.
+- Áreas del Derecho: El Código Penal vigente de Honduras se aprobó con el Decreto 130-2017 y reemplazó al Código Penal de 1983.
+- Áreas del Derecho: El Código Penal anterior de Honduras se aprobó con el Decreto 144-83, del año 1983.
+- Áreas del Derecho: El Código Procesal Penal de Honduras se aprobó con el Decreto 9-99-E.
+- Áreas del Derecho: El Código del Trabajo de Honduras se emitió con el Decreto 189 del año 1959.
+- Áreas del Derecho: El Código de Familia de Honduras se emitió con el Decreto 76-84 del año 1984.
+- Áreas del Derecho: El Código de Comercio de Honduras se aprobó con el Decreto 73-50 del año 1950.
+- Áreas del Derecho: En Honduras, la jornada ordinaria diurna es de 8 horas diarias y 44 horas semanales.
+- Áreas del Derecho: En Honduras, la jornada ordinaria nocturna es de 6 horas diarias y 36 horas semanales.
+- Áreas del Derecho: En Honduras, la jornada ordinaria mixta es de 7 horas diarias y 42 horas semanales.
+- Áreas del Derecho: En Honduras, el trabajo en jornada nocturna se paga con un recargo del 25 por ciento sobre el diurno.
+- Áreas del Derecho: El Código Procesal Penal de Honduras dice que todo imputado se trata como inocente mientras no se declare su culpabilidad.
 - Derechos humanos: Los derechos humanos forman parte de la formación jurídica en UTH.
 - Derechos humanos: El estudio de los derechos humanos fortalece la ética profesional.
 - Derechos humanos: La asignatura de Derechos Humanos se ubica en el quinto período en UTH.
 - Derechos humanos: La defensa de los derechos fundamentales guía la práctica jurídica.
 - Derechos humanos: El respeto a la dignidad humana es clave en el ejercicio del Derecho.
+- Derechos humanos: Los derechos humanos son los que tiene toda persona por el hecho de serlo, sin importar su origen, sexo, religión o condición.
+- Derechos humanos: Los derechos humanos son universales, inalienables, indivisibles e interdependientes.
+- Derechos humanos: La Organización de las Naciones Unidas se fundó en 1945, después de la Segunda Guerra Mundial.
+- Derechos humanos: La Declaración Universal de Derechos Humanos se adoptó el 10 de diciembre de 1948 en París.
+- Derechos humanos: La Asamblea General de la ONU aprobó la Declaración Universal de Derechos Humanos con la resolución 217 A.
+- Derechos humanos: Eleanor Roosevelt presidió el comité que redactó la Declaración Universal de Derechos Humanos.
+- Derechos humanos: La Declaración Universal de Derechos Humanos tiene 30 artículos.
+- Derechos humanos: El 10 de diciembre se celebra el Día de los Derechos Humanos, por la fecha de la Declaración Universal.
+- Derechos humanos: El artículo 1 de la Declaración Universal dice que todos los seres humanos nacen libres e iguales en dignidad y derechos.
+- Derechos humanos: La Declaración Universal de Derechos Humanos no es un tratado, pero sirvió de base para los tratados posteriores.
+- Derechos humanos: Los derechos civiles y políticos, como la vida, la libertad y el voto, se conocen como derechos de primera generación.
+- Derechos humanos: Los derechos económicos, sociales y culturales, como el trabajo, la salud y la educación, se conocen como derechos de segunda generación.
+- Derechos humanos: Los derechos de solidaridad, como el derecho a un ambiente sano y a la paz, se conocen como derechos de tercera generación.
+- Derechos humanos: En 1966 se adoptaron los dos Pactos Internacionales, uno de derechos civiles y políticos y otro de derechos económicos, sociales y culturales.
+- Derechos humanos: La Convención sobre los Derechos del Niño se adoptó en 1989.
+- Derechos humanos: La Convención Americana sobre Derechos Humanos también se llama Pacto de San José.
+- Derechos humanos: La Convención Americana sobre Derechos Humanos entró en vigor el 18 de julio de 1978.
+- Derechos humanos: La Corte Interamericana de Derechos Humanos tiene su sede en San José, Costa Rica.
+- Derechos humanos: La Comisión Interamericana de Derechos Humanos tiene su sede en Washington, D. C.
+- Derechos humanos: La Comisión y la Corte Interamericanas son órganos del sistema de la Organización de los Estados Americanos.
+- Derechos humanos: El caso Velásquez Rodríguez contra Honduras fue la primera sentencia de fondo de la Corte Interamericana, dictada el 29 de julio de 1988.
+- Derechos humanos: En el caso Velásquez Rodríguez, la Corte Interamericana declaró responsable a Honduras por la desaparición de una persona detenida en 1981.
+- Derechos humanos: La desaparición forzada es la privación de libertad de una persona por agentes del Estado, seguida de la negativa a dar información sobre su paradero.
+- Derechos humanos: El artículo 59 de la Constitución de Honduras dice que la persona humana es el fin supremo de la sociedad y del Estado.
+- Derechos humanos: El artículo 59 de la Constitución de Honduras dice que la dignidad del ser humano es inviolable.
+- Derechos humanos: El artículo 60 de la Constitución de Honduras dice que todos los hondureños son iguales ante la ley.
+- Derechos humanos: La Constitución de Honduras declara que el derecho a la vida es inviolable.
+- Derechos humanos: La Constitución de Honduras prohíbe la pena de muerte.
+- Derechos humanos: La Constitución de Honduras prohíbe las torturas y las penas o tratos crueles, inhumanos o degradantes.
+- Derechos humanos: La Constitución de Honduras garantiza la libertad de emitir el pensamiento por cualquier medio, sin previa censura.
+- Derechos humanos: La Constitución de Honduras garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen.
+- Derechos humanos: La Constitución de Honduras garantiza las libertades de asociación y de reunión, mientras no sean contrarias al orden público.
+- Derechos humanos: La Constitución de Honduras establece que el derecho de defensa es inviolable.
+- Derechos humanos: La Constitución de Honduras crea el Comisionado Nacional de los Derechos Humanos para garantizar los derechos y libertades reconocidos en ella.
+- Derechos humanos: El Comisionado Nacional de los Derechos Humanos, conocido como CONADEH, investiga denuncias de violaciones cometidas por autoridades e instituciones públicas.
 - Nociones constitucionales: El derecho constitucional estudia la organización del Estado.
 - Nociones constitucionales: El derecho constitucional analiza los poderes públicos y sus límites.
 - Nociones constitucionales: Derecho Constitucional se cursa en el tercer período en UTH.
 - Nociones constitucionales: El derecho procesal constitucional protege las garantías constitucionales.
 - Nociones constitucionales: Derecho Procesal Constitucional se cursa en el undécimo período en UTH.
+- Nociones constitucionales: La Constitución es la norma suprema de un Estado, porque organiza el poder y reconoce los derechos de las personas.
+- Nociones constitucionales: La Constitución de Honduras vigente entró en vigencia el 20 de enero de 1982.
+- Nociones constitucionales: La Constitución de Honduras tiene 379 artículos.
+- Nociones constitucionales: La Constitución de Honduras fue elaborada por una Asamblea Nacional Constituyente.
+- Nociones constitucionales: El artículo 1 de la Constitución dice que Honduras es un Estado de derecho, soberano, constituido como república libre, democrática e independiente.
+- Nociones constitucionales: El artículo 2 de la Constitución dice que la soberanía corresponde al pueblo, del cual emanan todos los poderes del Estado.
+- Nociones constitucionales: La forma de gobierno de Honduras es republicana, democrática y representativa.
+- Nociones constitucionales: El gobierno de Honduras se ejerce por tres poderes, que son el Legislativo, el Ejecutivo y el Judicial.
+- Nociones constitucionales: La separación de poderes divide el poder del Estado en legislativo, ejecutivo y judicial para evitar abusos.
+- Nociones constitucionales: La Constitución de Honduras establece como mecanismos de participación ciudadana el referéndum, el plebiscito y la iniciativa ciudadana.
+- Nociones constitucionales: El idioma oficial de Honduras es el español.
+- Nociones constitucionales: Los símbolos nacionales de Honduras son la Bandera, el Escudo y el Himno.
+- Nociones constitucionales: Según la Constitución, son ciudadanos todos los hondureños mayores de dieciocho años.
+- Nociones constitucionales: El Título III de la Constitución trata de las declaraciones, derechos y garantías.
+- Nociones constitucionales: El Título IV de la Constitución trata de las garantías constitucionales.
+- Nociones constitucionales: El Título V de la Constitución trata de los poderes del Estado.
+- Nociones constitucionales: El artículo 182 de la Constitución reconoce las garantías de hábeas corpus o exhibición personal y de hábeas data.
+- Nociones constitucionales: El hábeas corpus protege la libertad personal de quien está preso o detenido de forma ilegal.
+- Nociones constitucionales: El hábeas data permite a una persona conocer los datos que guardan sobre ella y pedir que se corrijan o se eliminen.
+- Nociones constitucionales: El artículo 183 de la Constitución reconoce la garantía de amparo.
+- Nociones constitucionales: El amparo protege a las personas contra los actos de autoridad que violan los derechos que reconoce la Constitución.
+- Nociones constitucionales: El artículo 184 de la Constitución dice que las leyes pueden declararse inconstitucionales por razón de forma o de contenido.
+- Nociones constitucionales: En Honduras, la Ley sobre Justicia Constitucional regula las garantías de hábeas corpus, hábeas data, amparo, inconstitucionalidad y revisión.
+- Nociones constitucionales: En Honduras, la restricción de garantías constitucionales no puede durar más de 45 días cada vez que se decreta.
+- Nociones constitucionales: El Poder Legislativo de Honduras lo ejerce el Congreso Nacional, formado por diputados elegidos por voto directo.
+- Nociones constitucionales: El Congreso Nacional de Honduras tiene 128 diputados propietarios.
+- Nociones constitucionales: Los diputados del Congreso Nacional de Honduras son elegidos por un período de cuatro años.
+- Nociones constitucionales: El Congreso Nacional de Honduras tiene la atribución de crear, decretar, interpretar, reformar y derogar las leyes.
+- Nociones constitucionales: La titularidad del Poder Ejecutivo la ejerce el Presidente de la República.
+- Nociones constitucionales: En Honduras, el Presidente y tres designados a la Presidencia se eligen en conjunto y de forma directa.
+- Nociones constitucionales: El período presidencial de Honduras es de cuatro años y empieza el 27 de enero.
+- Nociones constitucionales: El Presidente de la República tiene a su cargo la administración general del Estado.
+- Nociones constitucionales: El Poder Judicial de Honduras imparte justicia en nombre del Estado y de forma gratuita.
+- Nociones constitucionales: Los órganos jurisdiccionales de Honduras aplican las leyes a casos concretos, juzgan y ejecutan lo juzgado.
+- Nociones constitucionales: La Corte Suprema de Justicia es el máximo órgano jurisdiccional de Honduras.
+- Nociones constitucionales: Los magistrados de la Corte Suprema de Justicia de Honduras son elegidos por el Congreso Nacional.
+- Nociones constitucionales: El período de los magistrados de la Corte Suprema de Justicia de Honduras es de siete años.
+- Nociones constitucionales: La Corte Suprema de Justicia de Honduras está organizada en salas, una de las cuales es la Sala de lo Constitucional.
+- Nociones constitucionales: El Ministerio Público de Honduras es el organismo profesional especializado que representa, defiende y protege los intereses generales de la sociedad.
+- Nociones constitucionales: El artículo 320 de la Constitución dice que si una norma constitucional y una ley ordinaria son incompatibles, se aplica la constitucional.
+- Nociones constitucionales: El artículo 321 de la Constitución dice que los servidores del Estado no tienen más facultades que las que la ley les da expresamente.
+- Nociones constitucionales: El artículo 323 de la Constitución dice que los funcionarios son responsables legalmente por su conducta oficial y están sujetos a la ley.
+- Nociones constitucionales: La Constitución de Honduras dice que no pierde su vigencia ni deja de cumplirse por actos de fuerza.
 
 Fuentes:
 - Plan de estudios de Licenciatura en Derecho, Universidad Tecnológica de Honduras (UTH).
 - Documento de referencia académica de Licenciatura en Derecho y Psicología (UTH).
+- Constitución de la República de Honduras, 1982.
+- Declaración Universal de Derechos Humanos, Organización de las Naciones Unidas, 1948.
+- Convención Americana sobre Derechos Humanos y sentencias de la Corte Interamericana de Derechos Humanos.
+- Código Penal, Código Procesal Penal, Código del Trabajo, Código de Familia, Código de Comercio y Código Civil de Honduras.
+- Ley sobre Justicia Constitucional de Honduras.
