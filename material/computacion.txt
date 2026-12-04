@@ -1,3 +1,4 @@
+6. Materias
 - Algoritmos: La búsqueda binaria busca en una lista ordenada comparando con el elemento central y descartando la mitad en cada paso.
 - Algoritmos: La búsqueda binaria tiene una complejidad temporal de O(log n) en el peor caso.
 - Algoritmos: La búsqueda secuencial recorre los elementos uno por uno y tiene complejidad O(n).
